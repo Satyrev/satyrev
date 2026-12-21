@@ -1,7 +1,7 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=asatyrev.asatyrev" />
 
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Roboto+Bold&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Artyom+Satyrev!;Full+Stack+Developer💻+&color=00eeff" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Roboto+Bold&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello!+👋;+I'm+Artyom+Satyrev!;Full+Stack+Developer💻+&color=00eeff" />
 </h1>
 
 <h3 align="center">About Me</h3>
@@ -9,9 +9,9 @@
 
 <div align="center">
  
- 🔭 Working on: **a new project**
+ 🌱 I’m a Full Stack Developer at Toronto Metropolitan University
  
- 🌱 Currently working with: **MongoDB, React**
+ 💻 I'm passionate about tech and I love to learn new things.
  
 
  </div>
